@@ -30,7 +30,6 @@
     --container-sm: 24rem;
     --container-lg: 32rem;
     --container-xl: 36rem;
-    --container-2xl: 42rem;
     --container-3xl: 48rem;
     --container-4xl: 56rem;
     --container-5xl: 64rem;
@@ -389,12 +388,6 @@
   .w-full {
     width: 100%;
   }
-  .max-w-3xl {
-    max-width: var(--container-3xl);
-  }
-  .max-w-4xl {
-    max-width: var(--container-4xl);
-  }
   .max-w-5xl {
     max-width: var(--container-5xl);
   }
@@ -537,8 +530,14 @@
   .bg-red-600 {
     background-color: var(--color-red-600);
   }
+  .bg-transparent {
+    background-color: transparent;
+  }
   .bg-white {
     background-color: var(--color-white);
+  }
+  .bg-none {
+    background-image: none;
   }
   .object-cover {
     object-fit: cover;
@@ -611,10 +610,6 @@
   .text-3xl {
     font-size: var(--text-3xl);
     line-height: var(--tw-leading, var(--text-3xl--line-height));
-  }
-  .text-4xl {
-    font-size: var(--text-4xl);
-    line-height: var(--tw-leading, var(--text-4xl--line-height));
   }
   .text-base {
     font-size: var(--text-base);
@@ -909,6 +904,9 @@
     .lg\:gap-x-12 {
       column-gap: calc(var(--spacing) * 12);
     }
+    .lg\:gap-x-24 {
+      column-gap: calc(var(--spacing) * 24);
+    }
     .lg\:px-0 {
       padding-inline: 0px;
     }
@@ -965,14 +963,37 @@
         background-color: color-mix(in oklab, var(--color-gray-800) 50%, transparent);
       }
     }
+    .dark\:bg-gray-800\/75 {
+      background-color: color-mix(in srgb, oklch(27.8% 0.033 256.848) 75%, transparent);
+    }
+    @supports (color: color-mix(in lab, red, red)) {
+      .dark\:bg-gray-800\/75 {
+        background-color: color-mix(in oklab, var(--color-gray-800) 75%, transparent);
+      }
+    }
     .dark\:bg-gray-900 {
       background-color: var(--color-gray-900);
+    }
+    .dark\:bg-transparent {
+      background-color: transparent;
+    }
+    .dark\:text-gray-100 {
+      color: var(--color-gray-100);
+    }
+    .dark\:text-gray-200 {
+      color: var(--color-gray-200);
     }
     .dark\:text-gray-300 {
       color: var(--color-gray-300);
     }
     .dark\:text-gray-400 {
       color: var(--color-gray-400);
+    }
+    .dark\:text-gray-600 {
+      color: var(--color-gray-600);
+    }
+    .dark\:text-gray-800 {
+      color: var(--color-gray-800);
     }
     .dark\:text-white {
       color: var(--color-white);

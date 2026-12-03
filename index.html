@@ -60,7 +60,7 @@
             </svg>
           </button>
         </div>
-        <div class="hidden lg:flex lg:gap-x-12">
+        <div class="hidden lg:flex lg:gap-x-24">
           <a
             href="#service"
             class="text-xl/9 font-semibold text-gray-900 dark:text-white hover:text-red-600 dark:hover:text-red-500"
@@ -73,12 +73,12 @@
             x-on:click="page = 'producten';menuOpen = false;$nextTick(() => window.scrollTo({ top: 0, behavior: 'smooth' }))"
             >Producten</a
           >
-          <a
+          <!-- <a
             href="#ligging"
             class="text-xl/9 font-semibold text-gray-900 dark:text-white hover:text-red-600 dark:hover:text-red-500"
             x-on:click="page = 'ligging';menuOpen = false;$nextTick(() => window.scrollTo({ top: 0, behavior: 'smooth' }))"
             >Ligging</a
-          >
+          > -->
           <a
             href="#contact"
             class="text-xl/9 font-semibold text-gray-900 dark:text-white hover:text-red-600 dark:hover:text-red-500"
@@ -90,7 +90,7 @@
           <a
             href="http://www.luxenaamplaat.be/"
             target="_blank"
-            class="text-xl/9 font-semibold text-gray-900 dark:text-white hover:text-red-200 dark:hover:text-red-500 flex bg-gray-100 gap-2 p-2 px-6 rounded-full hover:bg-gray-600 dark:hover:bg-gray-800 items-center hover:text-white"
+            class="text-xl/9 font-semibold text-gray-900 dark:text-gray-600 hover:text-red-200 dark:hover:text-red-500 flex bg-gray-100 gap-2 p-2 px-6 rounded-full hover:bg-gray-600 dark:hover:bg-gray-800 items-center hover:text-white"
           >
             <span aria-hidden="true" class="mr-2">
               <svg
@@ -179,12 +179,12 @@
                         x-on:click="page = 'producten';menuOpen = false;$nextTick(() => window.scrollTo({ top: 0, behavior: 'smooth' }))"
                         >Producten</a
                       >
-                      <a
+                      <!-- <a
                         href="#ligging"
                         class="-mx-3 block rounded-lg px-3 py-2 text-2xl/9 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5 hover:text-red-600 dark:hover:text-red-500"
                         x-on:click="page = 'ligging';menuOpen = false;$nextTick(() => window.scrollTo({ top: 0, behavior: 'smooth' }))"
                         >Ligging</a
-                      >
+                      > -->
                       <a
                         href="#contact"
                         class="-mx-3 block rounded-lg px-3 py-2 text-2xl/9 font-semibold text-gray-900 hover:bg-gray-50 dark:text-white dark:hover:bg-white/5 hover:text-red-600 dark:hover:text-red-500"
@@ -231,7 +231,7 @@
       x-cloak
     >
       <div
-        class="max-w-5xl mx-auto divide-y divide-gray-200 overflow-hidden rounded-lg bg-white shadow-sm dark:divide-white/10 dark:bg-gray-800/50 dark:shadow-none dark:outline dark:-outline-offset-1 dark:outline-white/10"
+        class="max-w-5xl mx-auto divide-y divide-gray-200 overflow-hidden rounded-lg bg-white shadow-sm dark:divide-white/10 dark:bg-gray-800/75 dark:shadow-none dark:outline dark:-outline-offset-1 dark:outline-white/10"
       >
         <div class="px-4 py-5 sm:px-6">
           <h2
@@ -242,7 +242,7 @@
         </div>
         <div class="px-4 py-5 sm:p-6 text-xs/6">
           <div
-            class="mt-2 max-w-xl space-y-4 text-base/7 text-gray-600 lg:max-w-none dark:text-gray-400"
+            class="mt-2 max-w-xl space-y-4 text-base/7 lg:max-w-none text-gray-600 dark:text-gray-200"
           >
             <h2
               class="text-xl font-medium text-gray-900 dark:text-white capitalize mt-4 relative pl-9"
@@ -287,7 +287,7 @@
             </p>
             <div class="mx-auto max-w-xl lg:mx-0 lg:max-w-lg">
               <p
-                class="mt-12 text-lg/8 text-gray-600 dark:text-gray-400 font-semibold relative pl-9"
+                class="mt-12 text-lg/8 text-gray-600 dark:text-gray-200 font-semibold relative pl-9"
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -305,10 +305,10 @@
                 </svg>
                 Openingsuren
               </p>
-              <p class="mt-3 text-lg/8 text-gray-600 dark:text-gray-400">
+              <p class="mt-3 text-lg/8 text-gray-600 dark:text-gray-200">
                 di-vr: 8u30 - 12u & 13u30 - 18u
               </p>
-              <p class="mt-1 text-lg/8 text-gray-600 dark:text-gray-400">
+              <p class="mt-1 text-lg/8 text-gray-600 dark:text-gray-200">
                 ma - zat - zon- & feestdagen: gesloten
               </p>
             </div>
@@ -325,7 +325,7 @@
       x-cloak
     >
       <div
-        class="max-w-5xl mx-auto divide-y divide-gray-200 overflow-hidden rounded-lg bg-white shadow-sm dark:divide-white/10 dark:bg-gray-800/50 dark:shadow-none dark:outline dark:-outline-offset-1 dark:outline-white/10"
+        class="max-w-5xl mx-auto divide-y divide-gray-200 overflow-hidden rounded-lg bg-white shadow-sm dark:divide-white/10 dark:bg-gray-800/75 dark:shadow-none dark:outline dark:-outline-offset-1 dark:outline-white/10"
       >
         <div class="px-4 py-5 sm:px-6">
           <h2
@@ -337,7 +337,7 @@
 
         <div class="px-4 py-5 sm:p-6 text-xs/6">
           <dl
-            class="mt-2 max-w-xl space-y-4 text-base/7 text-gray-600 lg:max-w-none dark:text-gray-400"
+            class="mt-2 max-w-xl space-y-4 text-base/7 text-gray-600 lg:max-w-none dark:text-gray-200"
           >
             <div class="relative pl-9">
               <dt class="inline font-semibold text-gray-900 dark:text-white">
@@ -508,7 +508,7 @@
       x-cloak
     >
       <div
-        class="max-w-5xl mx-auto divide-y divide-gray-200 overflow-hidden rounded-lg bg-white shadow-sm dark:divide-white/10 dark:bg-gray-800/50 dark:shadow-none dark:outline dark:-outline-offset-1 dark:outline-white/10"
+        class="max-w-5xl mx-auto divide-y divide-gray-200 overflow-hidden rounded-lg bg-white shadow-sm dark:divide-white/10 dark:bg-gray-800/75 dark:shadow-none dark:outline dark:-outline-offset-1 dark:outline-white/10"
       >
         <div class="px-4 py-5 sm:px-6">
           <h2
@@ -520,7 +520,7 @@
 
         <div class="px-4 py-5 sm:p-6 text-xs/6">
           <dl
-            class="mt-2 max-w-xl space-y-4 text-base/7 text-gray-600 lg:max-w-none dark:text-gray-400"
+            class="mt-2 max-w-xl space-y-4 text-base/7 text-gray-600 lg:max-w-none dark:text-gray-200"
           >
             <div class="relative pl-9">
               <dt class="inline font-semibold text-gray-900 dark:text-white">
@@ -674,7 +674,7 @@
           </dl>
 
           <div class="sm:px-6 lg:px-0">
-            <div class="bg-white py-4 sm:py-12 dark:bg-gray-900">
+            <div class="bg-transparent py-4 sm:py-12 dark:bg-transparent">
               <ul role="list" class="grid grid-cols-1 sm:grid-cols-3 gap-8">
                 <li class="flex items-center justify-center">
                   <img
@@ -703,7 +703,7 @@
         </div>
       </div>
     </section>
-    <section
+    <!-- <section
       id="ligging"
       x-ref="ligging"
       class="px-4 py-12 min-h-[300px]"
@@ -712,7 +712,7 @@
       x-cloak
     >
       <div
-        class="max-w-5xl mx-auto divide-y divide-gray-200 overflow-hidden rounded-lg bg-white shadow-sm dark:divide-white/10 dark:bg-gray-800/50 dark:shadow-none dark:outline dark:-outline-offset-1 dark:outline-white/10"
+        class="max-w-5xl mx-auto divide-y divide-gray-200 overflow-hidden rounded-lg bg-white shadow-sm dark:divide-white/10 dark:bg-gray-800/75 dark:shadow-none dark:outline dark:-outline-offset-1 dark:outline-white/10"
       >
         <div class="x-4 py-5 sm:p-6 text-xs/6">
           <h2
@@ -735,7 +735,7 @@
           </div>
         </div>
       </div>
-    </section>
+    </section> -->
     <section
       id="contact"
       x-ref="contact"
@@ -745,7 +745,7 @@
       x-cloak
     >
       <div
-        class="max-w-5xl mx-auto divide-y divide-gray-200 overflow-hidden rounded-lg bg-white shadow-sm dark:divide-white/10 dark:bg-gray-800/50 dark:shadow-none dark:outline dark:-outline-offset-1 dark:outline-white/10"
+        class="max-w-5xl mx-auto divide-y divide-gray-200 overflow-hidden rounded-lg bg-white shadow-sm dark:divide-white/10 dark:bg-gray-800/75 dark:shadow-none dark:outline dark:-outline-offset-1 dark:outline-white/10"
       >
         <div class="px-4 py-5 sm:p-6 text-xs/6">
           <h2
@@ -759,7 +759,7 @@
             class="mx-auto max-w-xl lg:mx-0 lg:max-w-full px-4 sm:px-6 lg:px-8"
           >
             <p
-              class="mt-1 text-lg/8 text-gray-600 dark:text-gray-400 font-semibold relative pl-9"
+              class="mt-1 text-lg/8 text-gray-600 dark:text-gray-200 font-semibold relative pl-9"
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -777,19 +777,19 @@
               </svg>
               Openingsuren
             </p>
-            <p class="mt-3 text-lg/8 text-gray-600 dark:text-gray-400">
+            <p class="mt-3 text-lg/8 text-gray-600 dark:text-gray-200">
               di-vr: 8u30 - 12u & 13u30 - 18u
             </p>
-            <p class="mt-1 text-lg/8 text-gray-600 dark:text-gray-400">
+            <p class="mt-1 text-lg/8 text-gray-600 dark:text-gray-200">
               ma - zat - zon- & feestdagen: gesloten
             </p>
             <p
-              class="mt-12 text-lg/8 text-gray-600 dark:text-gray-400 font-semibold"
+              class="mt-12 text-lg/8 text-gray-600 dark:text-gray-200 font-semibold"
             >
               Adres, telefoonnummer en e-mailadres
             </p>
             <dl
-              class="mt-3 space-y-4 text-base/7 text-gray-600 dark:text-gray-300"
+              class="mt-3 space-y-4 text-base/7 text-gray-600 dark:text-gray-200"
             >
               <div class="flex gap-x-4">
                 <dt class="flex-none">
@@ -801,7 +801,7 @@
                     stroke-width="1.5"
                     data-slot="icon"
                     aria-hidden="true"
-                    class="h-7 w-6 text-gray-400"
+                    class="h-7 w-6 text-gray-600 dark:text-gray-200"
                   >
                     <path
                       d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"
@@ -828,7 +828,7 @@
                     stroke-width="1.5"
                     data-slot="icon"
                     aria-hidden="true"
-                    class="h-7 w-6 text-gray-400"
+                    class="h-7 w-6 text-gray-600 dark:text-gray-200"
                   >
                     <path
                       d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"
@@ -855,7 +855,7 @@
                     stroke-width="1.5"
                     data-slot="icon"
                     aria-hidden="true"
-                    class="h-7 w-6 text-gray-400"
+                    class="h-7 w-6 text-gray-600 dark:text-gray-200"
                   >
                     <path
                       d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3.75h.008v.008h-.008v-.008Zm0 3h.008v.008h-.008v-.008Zm0 3h.008v.008h-.008v-.008Z"
@@ -971,7 +971,7 @@
               </div>
             </div>
             <div class="md:grid md:grid-cols-2 md:gap-8">
-              <div>
+              <!-- <div>
                 <ul role="list" class="mt-2 space-y-1">
                   <li>
                     <a
@@ -982,7 +982,7 @@
                     >
                   </li>
                 </ul>
-              </div>
+              </div> -->
               <div class="mt-4 md:mt-0">
                 <ul role="list" class="mt-2 space-y-1">
                   <li>
